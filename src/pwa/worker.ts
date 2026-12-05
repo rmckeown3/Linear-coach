@@ -20,11 +20,11 @@ self.addEventListener("fetch", (event) => {
     if (cached) return cached;
     try {
       const response = await fetch(request);
-      if (response.ok && url.pathname.startsWith("/linear-coach/")) cache.put(request, response.clone());
+      if (response.ok && url.pathname.startsWith("/Linear-coach/")) cache.put(request, response.clone());
       return response;
     } catch (error) {
       if (request.mode === "navigate") {
-        const fallback = await cache.match("/linear-coach/index.html");
+        const fallback = await cache.match("/Linear-coach/index.html");
         if (fallback) return fallback;
       }
       throw error;

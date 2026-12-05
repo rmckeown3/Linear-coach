@@ -3,6 +3,6 @@ import { defineConfig } from "vite";
 import { spaFallbackPlugin } from "./vite.spa.ts";
 
 export default defineConfig({
-  base: "/linear-coach/",
+  base: "/Linear-coach/",
   plugins: [react(), spaFallbackPlugin()],
 });

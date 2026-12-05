@@ -23,9 +23,9 @@ export function spaFallbackPlugin(): Plugin {
       copyFileSync("dist/index.html", "dist/404.html");
       const files = walk("dist").filter((file) => !file.endsWith("sw.js"));
       const urls = files
-        .map((file) => `/linear-coach/${relative("dist", file).split("\\").join("/")}`)
+        .map((file) => `/Linear-coach/${relative("dist", file).split("\\").join("/")}`)
         .sort();
-      if (!urls.includes("/linear-coach/")) urls.unshift("/linear-coach/");
+      if (!urls.includes("/Linear-coach/")) urls.unshift("/Linear-coach/");
       const version = createHash("sha256").update(urls.join("|")).digest("hex").slice(0, 10);
       writeFileSync("dist/sw.js", renderServiceWorker(urls, version));
     },

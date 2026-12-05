@@ -4,7 +4,9 @@ Mobile-first Algebra 1 tutor for linear functions. Brayden takes a diagnostic, s
 
 It is an installable PWA. After one visit it works offline. Progress stays on the phone. If you paste a Google Apps Script URL into `src/config.ts`, every finished session is also posted to a spreadsheet.
 
-Live site, after GitHub Pages is turned on: [https://rmckeown3.github.io/linear-coach/](https://rmckeown3.github.io/linear-coach/)
+Live site, after GitHub Pages is turned on: [https://rmckeown3.github.io/Linear-coach/](https://rmckeown3.github.io/Linear-coach/)
+
+The repository's canonical name is `Linear-coach`, and GitHub Pages uses that casing in the path. The Vite base is `/Linear-coach/` so scripts, the manifest, and the service worker all match. Renaming the repo to lowercase `linear-coach` would publish at `/linear-coach/` and the base path would need to change with it.
 
 ## Run it locally
 
@@ -14,7 +16,7 @@ npm test
 npm run dev
 ```
 
-Open [http://localhost:5173/linear-coach/](http://localhost:5173/linear-coach/). The dev server uses the same `/linear-coach/` base path as GitHub Pages.
+Open [http://localhost:5173/Linear-coach/](http://localhost:5173/Linear-coach/). The dev server uses the same `/Linear-coach/` base path as GitHub Pages.
 
 ```bash
 npm run build
@@ -74,13 +76,13 @@ The repo owner needs to flip one setting the first time:
 
 **Settings → Pages → Build and deployment → Source: GitHub Actions**
 
-Until that is set, the workflow can succeed at building and still have nowhere to publish. After it is set, the site is at `https://rmckeown3.github.io/linear-coach/`.
+Until that is set, the workflow can succeed at building and still have nowhere to publish. After it is set, the site is at `https://rmckeown3.github.io/Linear-coach/`.
 
 ## Scripts
 
 | Command | What it does |
 | --- | --- |
-| `npm run dev` | Local app at `/linear-coach/` |
+| `npm run dev` | Local app at `/Linear-coach/` |
 | `npm test` | Generators, answer checking, progress, sync, manifest |
 | `npm run build` | Typecheck and production build |
 | `npm run preview` | Serve the production build |

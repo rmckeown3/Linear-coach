@@ -23,9 +23,9 @@ describe("installable PWA", () => {
   });
 
   it("service worker handles fetch and precaches the app shell", () => {
-    const source = renderServiceWorker(["/linear-coach/", "/linear-coach/index.html"], "test");
+    const source = renderServiceWorker(["/Linear-coach/", "/Linear-coach/index.html"], "test");
     expect(source).toContain('self.addEventListener("fetch"');
     expect(source).toContain("skipWaiting");
-    expect(source).toContain("/linear-coach/index.html");
+    expect(source).toContain("/Linear-coach/index.html");
   });
 });
