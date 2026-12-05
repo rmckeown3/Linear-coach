@@ -4,6 +4,7 @@ import { SKILLS } from "../content/skills.ts";
 import { levelInfo, statusOf } from "../state/model.ts";
 import { buildDiagnostic, buildQuick, buildTest } from "../state/session.ts";
 import { useStore } from "../state/store.tsx";
+import { CoachPicks } from "../ui/CoachPicks.tsx";
 
 export function Home() {
   const { progress, startSession } = useStore();
@@ -24,6 +25,7 @@ export function Home() {
       <p className="kicker">Algebra 1 · Linear functions</p>
       <h1>Hey {STUDENT_NAME}.</h1>
       <p className="lede">We'll find the exact piece of linear functions that's slipping, teach that piece, and check it again.</p>
+      <CoachPicks progress={progress} />
       <section className="card level-card">
         <div className="row spread">
           <div>

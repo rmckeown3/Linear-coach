@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { CLUSTERS, SKILLS } from "../content/skills.ts";
 import { statusOf, type Mastery } from "../state/model.ts";
 import { useStore } from "../state/store.tsx";
+import { CoachPicks } from "../ui/CoachPicks.tsx";
 
 const FILTERS = ["all", "not-yet", "shaky", "mastered"] as const;
 
@@ -15,6 +16,7 @@ export function Map() {
     <div className="screen stack">
       <p className="kicker">Skill map</p>
       <h1>Where you stand</h1>
+      <CoachPicks progress={progress} />
       <div className="filters">
         {FILTERS.map((item) => (
           <button key={item} type="button" className={filter === item ? "on" : ""} onClick={() => setFilter(item)}>

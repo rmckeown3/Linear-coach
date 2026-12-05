@@ -1,5 +1,8 @@
+/** Bump this when phones should drop the previous cache even if asset names match. */
+export const CACHE_GENERATION = "2";
+
 export function renderServiceWorker(urls: string[], version: string): string {
-  return `const CACHE = "linear-coach-${version}";
+  return `const CACHE = "linear-coach-v${CACHE_GENERATION}-${version}";
 const ASSETS = ${JSON.stringify(urls)};
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
